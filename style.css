@@ -1,0 +1,37 @@
+/* تحسينات السرعة والأداء */
+.message {
+    animation: slideIn 0.2s ease; /* أسرع */
+}
+
+.ai-badge {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 10px;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.message-time {
+    font-size: 10px;
+    opacity: 0.6;
+}
+
+/* تحسين أداء CSS */
+* {
+    will-change: auto;
+}
+
+.chat-container {
+    scroll-behavior: smooth;
+}
+
+/* تجربة مستخدم أفضل */
+#userInput {
+    transition: border 0.1s ease;
+}
+
+.send-btn {
+    transition: transform 0.1s ease;
+}
